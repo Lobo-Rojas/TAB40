@@ -1,0 +1,17 @@
+# run outputs (can contain private gold or raw model responses; archive releases instead)
+TAB40_runs/
+rater_packet/
+# private answer key: regenerate it with `python build_tab40.py --outdir <private folder>`
+dataset/TAB40_gold.json
+TAB40_gold.json
+# secrets and local configuration
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# generated figures are rebuilt by analysis/make_figures.py
+analysis/figures/*
+!analysis/figures/.gitkeep

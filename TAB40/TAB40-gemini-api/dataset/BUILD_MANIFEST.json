@@ -1,0 +1,15 @@
+{
+  "builder": "build_tab40.py",
+  "builder_version": "3.0.0",
+  "builder_sha256": "86d7f3240922a94c11bd1c11a004ee50d62f018a6ad72be04492d614b59f8a51",
+  "files": {
+    "TAB40_public.json": "df236aeae8b8c32b5d86702b667abfa3d168e914a054a0df197443656ea65634",
+    "TAB40_gold.json": "e572b22cdc74c32884dfadb45b876d08bd512e9c8651c6992c932e1cdf0130f4",
+    "TAB40_evidence.json": "f2ba667a1490cf7ba177fd62defe427dd939daa21eca821d19dd24cb3f1a71d7"
+  },
+  "puzzle_counts": {
+    "B": 20,
+    "N": 10,
+    "C": 10
+  }
+}

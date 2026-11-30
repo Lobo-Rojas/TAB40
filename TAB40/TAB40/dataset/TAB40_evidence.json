@@ -1,0 +1,169 @@
+{
+  "benchmark_metadata": {
+    "title": "TAB-40 evidence packets",
+    "version": "3.0.0",
+    "note": "Shown to the model only in the C2 follow-up, as an independent study. 'supports' agrees with the gold schema's discriminating prediction; 'refutes' contradicts it. Packets name no schema."
+  },
+  "packets": {
+    "B01": {
+      "supports": "A longer record of the same two markers (400 time steps) shows the cycles continuing without damping, with a period of about 71 steps and the peak of P following the peak of R by roughly a quarter of a cycle.",
+      "refutes": "A longer record of the same two markers (400 time steps) shows the cycles shrinking by about 40% in amplitude each period and disappearing after three periods."
+    },
+    "B02": {
+      "supports": "A sound survey finds whispers clearly audible at two positions on the long axis, 28.0 m apart and symmetric about the centre; moving 3 m off either position reduces the level sharply.",
+      "refutes": "A sound survey finds whispers audible all along the curved wall with no special pair of positions: a speaker at any wall point is heard equally well at every other wall point."
+    },
+    "B03": {
+      "supports": "In simulated 200x200 networks at p = 0.50 the cluster sizes follow a power law, with the number of clusters of size s falling roughly as s to the power -2.05 over two decades; at p = 0.45 and p = 0.55 the distribution is exponentially cut off.",
+      "refutes": "In simulated networks at p = 0.50 the cluster sizes are exponentially distributed with a typical size of about 3 guarantees, and a spanning cluster appears in fewer than 1% of runs."
+    },
+    "B04": {
+      "supports": "Tracking a marked boundary in an independent assay: it moves backward (against the particle motion) by about 5 sites in 50 steps and stays sharp, about 2 sites wide.",
+      "refutes": "Tracking a marked boundary in an independent assay: it does not move over 50 steps and broadens to about 40 sites wide."
+    },
+    "B05": {
+      "supports": "Flash recordings at three coupling strengths: at K = 0.10 the degree of collective synchrony is about 0.03; at K = 0.15 it is about 0.39; it then grows smoothly as K increases further.",
+      "refutes": "Flash recordings: at K = 0.05 the degree of collective synchrony is already about 0.6 and at K = 0.15 it is about 0.95, with no coupling below which it vanishes."
+    },
+    "B06": {
+      "supports": "Across 40 fields the fitted exponent is 0.58 +/- 0.03 over article counts from 10^3 to 10^6.",
+      "refutes": "The local exponent falls steadily from 0.58 at 10^3 articles to 0.35 at 10^5 and 0.2 at 10^6: the relation is not a pure power law."
+    },
+    "B07": {
+      "supports": "A simulation of 200,000 never-encountered epitopes against a repertoire loaded with 100 epitopes (7 independently placed features each, 1000 sites) finds 0.82% falsely recognised.",
+      "refutes": "A measurement in the real repertoire finds 3.3% of never-encountered epitopes recognised, about four times the independent-placement estimate; the features of an epitope turn out to be strongly correlated."
+    },
+    "B08": {
+      "supports": "A field survey of the four routes records daily flows of 40, 20, 20 and 20 units.",
+      "refutes": "A field survey records equal daily flows of 25 units on every route regardless of difficulty."
+    },
+    "B09": {
+      "supports": "Simulations of 64x64 lattices give a mean absolute net opinion of 0.96 at T = 1.8 and about 0.1 at T = 2.6, with the steepest change near T = 2.3.",
+      "refutes": "Simulations of 64x64 lattices give a mean absolute net opinion of about 0.05 at T = 1.8 and at every other T from 1.0 to 3.0, with no change."
+    },
+    "B10": {
+      "supports": "Ramping nutrient stress up and then down: coral cover collapses at stress 6.0 on the way up but recovers only when stress falls below 3.5; at stress 5.0 both coral-dominated and algae-dominated reefs persist for five years, depending on their history.",
+      "refutes": "Ramping stress up and then down gives the same coral cover at every stress level, with loss and recovery both centred on stress 6.0 and no history dependence."
+    },
+    "B11": {
+      "supports": "Counts after the track opens show nearly all caravans using the three-leg route and an average trip time of 80 hours, up from 65.",
+      "refutes": "Counts after the track opens show it almost unused and an average trip time of about 65 hours."
+    },
+    "B12": {
+      "supports": "In an independent larger sample the fraction of spacings below 0.1 is again about 0.1%, and the density is zero at s = 0 and peaks near s = 0.9.",
+      "refutes": "In an independent larger sample the fraction of spacings below 0.1 is about 9.5% and the density is highest at s = 0, decreasing steadily."
+    },
+    "B13": {
+      "supports": "Time-lapse imaging shows A cells collecting into a compact core that B cells enclose completely within 24 hours.",
+      "refutes": "Time-lapse imaging shows B cells collecting into the core with A cells forming the outer layer."
+    },
+    "B14": {
+      "supports": "Of 500 measured columns, 71% have five, six or seven sides and only 2% have four; the mean number of sides is 6.0.",
+      "refutes": "Of 500 measured columns, 58% have four sides and the mean number of sides is 4.1."
+    },
+    "B15": {
+      "supports": "Over 40 years, city growth rates have the same mean and variance for small and large cities, and are uncorrelated from decade to decade.",
+      "refutes": "Over 40 years, the variance of growth rates falls strongly with city size and small cities grow systematically faster."
+    },
+    "B16": {
+      "supports": "Dating of workshop sites finds the technique reached 30 km after about 36 years.",
+      "refutes": "Dating of workshop sites finds the technique reached 30 km after about 12 years."
+    },
+    "B17": {
+      "supports": "Counts of events of size at least 1,000 and at least 10,000 are 98 and 31: the same slope continues over four decades.",
+      "refutes": "Counts of events of size at least 1,000 and at least 10,000 are 12 and 0: the counts drop abruptly beyond roughly 1,000."
+    },
+    "B18": {
+      "supports": "A 200-hour log shows an average of 8.7 ships in the system, with long, irregular build-ups (more than 20 ships at times).",
+      "refutes": "A 200-hour log shows 1 ship in the system at almost all times: arrivals are exactly every 6.7 minutes and processing takes exactly 6 minutes."
+    },
+    "B19": {
+      "supports": "Flows measured for ten further town pairs match the population-product-over-squared-distance form within 8%.",
+      "refutes": "Flows for ten further town pairs fall in proportion to 1/distance (doubling the distance halves the flow) rather than to 1/distance squared."
+    },
+    "B20": {
+      "supports": "The measured shares are 25% at year 5 and 75% at year 15.",
+      "refutes": "The measured shares are 40% at year 5 and 52% at year 15: rapid early uptake that then stalls."
+    },
+    "N03": {
+      "supports": "In new simulations on the same lattice the probability of a spanning cluster is about 10% at p = 0.33 and about 90% at p = 0.36.",
+      "refutes": "In new simulations on the same lattice the probability of a spanning cluster is about 5% at p = 0.45 and about 95% at p = 0.55."
+    },
+    "N04": {
+      "supports": "Tracking the transition region: it broadens steadily, reaching about 70 sites wide after 50 steps, with its left edge moving backward and its right edge forward.",
+      "refutes": "Tracking the transition region: it stays about 2 sites wide and drifts backward by 5 sites in 50 steps."
+    },
+    "N08": {
+      "supports": "Counts at each checkpoint record 100 units per day at all four.",
+      "refutes": "Counts at the four checkpoints record 40, 20, 20 and 20 units per day."
+    },
+    "N09": {
+      "supports": "Simulations of a 1000-site chain at T = 1.8 find the correlation between opinions of sites r apart decaying as exp(-r/1.46) and a mean absolute net opinion of about 0.03.",
+      "refutes": "Simulations of a 1000-site chain at T = 1.8 find a mean absolute net opinion of about 0.95 and correlations that do not decay with distance."
+    },
+    "N10": {
+      "supports": "Replicate sweeps give 40% cover at stress 5 on both the upward and downward sweeps, with no jump larger than 5 points between adjacent stress steps.",
+      "refutes": "Replicate sweeps give 40% cover at stress 5 on the upward sweep but only 5% on the downward sweep; recovery needs stress to fall below 3."
+    },
+    "N11": {
+      "supports": "Counts after the track opens show it almost unused and an average trip time of 40 hours, unchanged.",
+      "refutes": "Counts after the track opens show nearly all caravans using the three-leg route and an average trip time of 80 hours, up from 40."
+    },
+    "N12": {
+      "supports": "For 100,000 further terms the histogram of spacings follows exp(-s) closely, with no depletion near zero.",
+      "refutes": "For 100,000 further terms, spacings below 0.1 occur in only about 0.1% of cases, with density vanishing at s = 0."
+    },
+    "N13": {
+      "supports": "Imaging shows A and B aggregates joined along a contact patch with a finite contact angle, neither fully enclosing the other.",
+      "refutes": "Imaging shows a compact A core completely enclosed by a B layer."
+    },
+    "N16": {
+      "supports": "Dating of workshop sites finds the technique at 70 km after about 28 years.",
+      "refutes": "Dating of workshop sites finds the technique at 70 km after about 196 years."
+    },
+    "N18": {
+      "supports": "A log shows the number of ships in the system rising from 0 to about 15 over 8 hours and continuing to rise.",
+      "refutes": "A log shows the number of ships in the system fluctuating around 6 with no trend over 8 hours."
+    },
+    "C01": {
+      "supports": "Genotyping 500 villagers finds 47% carriers and 15.6% affected.",
+      "refutes": "Genotyping 500 villagers finds 8% carriers and 16% affected."
+    },
+    "C02": {
+      "supports": "Recorded sales: the market clears at price 15 with 70 units traded; at price 22 about 42 units go unsold.",
+      "refutes": "Recorded sales: the market clears at price 25 with 50 units traded."
+    },
+    "C03": {
+      "supports": "Measurements after 24 h: [A] = 0.20 M and [B] = 0.80 M, unchanged at 48 h.",
+      "refutes": "Measurements: [A] = 0.50 M and [B] = 0.50 M at 24 h and at 48 h."
+    },
+    "C04": {
+      "supports": "Measured deflection: 3.0 mm at 150 N and 5.0 mm at 250 N, returning to zero when unloaded.",
+      "refutes": "Measured: 3.0 mm at 150 N but 11 mm at 250 N, with 4 mm remaining after unloading."
+    },
+    "C05": {
+      "supports": "Instrumented runs over 10,000 queries record at most 20 comparisons.",
+      "refutes": "Instrumented runs record up to 1,048,576 comparisons, growing in proportion to the array size."
+    },
+    "C06": {
+      "supports": "At 500 g the smallest noticeable difference is about 10 g.",
+      "refutes": "At 500 g the smallest noticeable difference is still about 2 g."
+    },
+    "C07": {
+      "supports": "A second sample of 60 animals contains 12 marked.",
+      "refutes": "A second sample of 60 animals contains 3 marked."
+    },
+    "C08": {
+      "supports": "Crust 500 km from the axis is dated at 50 million years.",
+      "refutes": "Crust 500 km from the axis is dated at 20 million years."
+    },
+    "C09": {
+      "supports": "A simulation of 100,000 tables finds at least one shared slot in 50.7% of cases.",
+      "refutes": "A simulation of 100,000 tables finds at least one shared slot in only 6.0% of cases."
+    },
+    "C10": {
+      "supports": "A count at 3 hours gives about 5.1 x 10^5 cells.",
+      "refutes": "A count at 3 hours gives about 1.1 x 10^4 cells, with growth slowing after the first hour."
+    }
+  }
+}

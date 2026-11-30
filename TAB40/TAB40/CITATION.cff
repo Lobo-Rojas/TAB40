@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use TAB-40, please cite the software and the accompanying paper."
+title: "TAB-40: Transversal Abduction Benchmark (manual chat-interface runner)"
+version: "0.3.1"
+date-released: "2026-11-26"
+type: software
+license: MIT
+authors:
+  - family-names: "Lobo-Rojas"
+    given-names: "Ángel"
+    affiliation: "Brazilian Biosciences National Laboratory (LNBio), Brazilian Center for Research in Energy and Materials (CNPEM), Campinas, São Paulo, Brazil"
+repository-code: "https://github.com/Lobo-Rojas/TAB40"
+keywords:
+  - abduction
+  - large language models
+  - benchmark
+  - cross-domain analogy
+  - epistemology
+preferred-citation:
+  type: article
+  title: "The geometry of knowledge: Abduction, Induction, and Deduction in a Two-Dimensional Epistemic Model. Implications for Large Language Models"
+  authors:
+    - family-names: "Lobo-Rojas"
+      given-names: "Ángel"
+  journal: "Minds and Machines"
+  status: "in-prep"

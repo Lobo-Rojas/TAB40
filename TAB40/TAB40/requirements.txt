@@ -1,0 +1,5 @@
+# The runner, generator and tests use only the Python standard library (Python 3.9+).
+# These are needed only for the analysis scripts in analysis/:
+numpy>=1.24
+matplotlib>=3.7
+pillow>=9.0
