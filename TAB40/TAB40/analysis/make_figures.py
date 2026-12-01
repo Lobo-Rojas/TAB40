@@ -266,8 +266,8 @@ def table(data, outdir):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--results", default="analysis/results")
-    ap.add_argument("--outdir", default="analysis/figures")
+    ap.add_argument("--results", default="results")
+    ap.add_argument("--outdir", default="figures")
     a = ap.parse_args()
     results, outdir = Path(a.results), Path(a.outdir)
     data = load(results, CONFIGS)
